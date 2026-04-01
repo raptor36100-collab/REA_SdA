@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604011206544DZYR9</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260401120654EGBTVP</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA_Matemáticas_Carlos_Álvarez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Carlos Álvarez Fernández</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775036544872</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>7225c273-3c5e-45bb-b464-40d3d9dbe166</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Matemáticas y funciones</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Matemáticas y funciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Matemáticas y funciones</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>7225c273-3c5e-45bb-b464-40d3d9dbe166</odePageId>
+      <odeBlockId>block-1775036648894-ub20tboso</odeBlockId>
+      <blockName>Matemáticas y funciones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>7225c273-3c5e-45bb-b464-40d3d9dbe166</odePageId>
+          <odeBlockId>block-1775036648894-ub20tboso</odeBlockId>
+          <odeIdeviceId>idevice-1775036648890-gtcpetyco</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>✔ Etapa y curso<br />✔ Materia<br />✔ Agrupamientos<br />✔ Temporalización<br />✔ Productos (infografía + podcast/vídeo)<br />✔ Herramientas digitales</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775036648890-gtcpetyco","textInfoDurationInput":"","textInfoDurationTextInput":"10 sesiones","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>✔ Etapa y curso<br />✔ Materia<br />✔ Agrupamientos<br />✔ Temporalización<br />✔ Productos (infografía + podcast/vídeo)<br />✔ Herramientas digitales</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775037109558-bbqn7pv5j</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775037109558-bbqn7pv5j</odePageId>
+      <odeBlockId>block-1775037165823-60bk00fdl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775037109558-bbqn7pv5j</odePageId>
+          <odeBlockId>block-1775037165823-60bk00fdl</odeBlockId>
+          <odeIdeviceId>idevice-1775037165821-x7i1gt06m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>JUSTIFICACIÓN</strong></p>
+<p>Aprender y comprender el uso de funciones de variable real en un contexto actual y realista, contextualizando conceptos tan relevantes como dominio, imagen o continuidad. </p>
+<p></p>
+<p><strong>ODS </strong>: ODS4, ODS8, ODS12<strong> </strong></p>
+<p><strong></strong></p>
+<p><strong>OBJETIVOS DE APRENDIZAJE: </strong></p>
+<p>- Comprobar la corrección matemática de las soluciones del problema, teniendo un en cuenta distintas perspectivas a nivel de mercado.</p>
+<p>- Formar conjeturas de forma guiada y plantear variantes para llegar a una generalización, utilizando las herramientas que sean necesarias, durante el estudio de la relación entre ambas variables</p>
+<p>- Proporcionar una representación computacional del problema planteado, creando algoritmos o modificando cuando sea necesario.</p>
+<p>- Establecer conexiones entre los conocimientos y experiencias previas del alumno y el reto en cuestión.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775037165821-x7i1gt06m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>JUSTIFICACIÓN</strong></p>\n<p>Aprender y comprender el uso de funciones de variable real en un contexto actual y realista, contextualizando conceptos tan relevantes como dominio, imagen o continuidad. </p>\n<p></p>\n<p><strong>ODS </strong>: ODS4, ODS8, ODS12<strong> </strong></p>\n<p><strong></strong></p>\n<p><strong>OBJETIVOS DE APRENDIZAJE: </strong></p>\n<p>- Comprobar la corrección matemática de las soluciones del problema, teniendo un en cuenta distintas perspectivas a nivel de mercado.</p>\n<p>- Formar conjeturas de forma guiada y plantear variantes para llegar a una generalización, utilizando las herramientas que sean necesarias, durante el estudio de la relación entre ambas variables</p>\n<p>- Proporcionar una representación computacional del problema planteado, creando algoritmos o modificando cuando sea necesario.</p>\n<p>- Establecer conexiones entre los conocimientos y experiencias previas del alumno y el reto en cuestión.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775037132007-1bejn3fzu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Elementos Curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos Curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775037132007-1bejn3fzu</odePageId>
+      <odeBlockId>block-1775037321162-ojflray0h</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775037132007-1bejn3fzu</odePageId>
+          <odeBlockId>block-1775037321162-ojflray0h</odeBlockId>
+          <odeIdeviceId>idevice-1775037321160-p7ptoed8n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>COMPETENCIAS ESPECÍFICAS: </strong>CE2, CE3, CE4, CE5, CE10</p>
+<p><strong>CRITERIOS DE EVALUACIÓN: </strong>CEV2.1, CEV2.2, CEV3.1, CEV3.2, CEV3.3, CEV4.1, CEV4.2, CEV5.1, CEV5.2, CEV10.1, CEV10.2.</p>
+<p><strong>DESCRIPTORES OPERATIVOS: </strong>STEM1, STEM2, CD2, CPSAA4, CC3, CE3, CCL1, CD1, CD5, STEM3, CD3, CCEC1, CCL5, CP3, CPSAA1, CPSAA3, CC2</p>
+<p><strong>SABERES BÁSICOS: </strong>BA8, BB2, BD1, BD4BD13, BD14, BD15</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775037321160-p7ptoed8n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>COMPETENCIAS ESPECÍFICAS: </strong>CE2, CE3, CE4, CE5, CE10</p>\n<p><strong>CRITERIOS DE EVALUACIÓN: </strong>CEV2.1, CEV2.2, CEV3.1, CEV3.2, CEV3.3, CEV4.1, CEV4.2, CEV5.1, CEV5.2, CEV10.1, CEV10.2.</p>\n<p><strong>DESCRIPTORES OPERATIVOS: </strong>STEM1, STEM2, CD2, CPSAA4, CC3, CE3, CCL1, CD1, CD5, STEM3, CD3, CCEC1, CCL5, CP3, CPSAA1, CPSAA3, CC2</p>\n<p><strong>SABERES BÁSICOS: </strong>BA8, BB2, BD1, BD4BD13, BD14, BD15</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775037139294-pl45odm1w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Metodologías Activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías Activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775037139294-pl45odm1w</odePageId>
+      <odeBlockId>block-1775037434339-9p8oivfgf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775037139294-pl45odm1w</odePageId>
+          <odeBlockId>block-1775037434339-9p8oivfgf</odeBlockId>
+          <odeIdeviceId>idevice-1775037434337-solbwsm7f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>METODOLOGÍA:</strong></p>
+<p>Aprendizaje basado en el pensamiento Aprendizaje cooperativo </p>
+<p>Aprendizaje basado en problemas Explicación gran-grupo</p>
+<p>Aprendizaje basado en proyectos Técnicas y dinámicas de grupo</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775037434337-solbwsm7f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>METODOLOGÍA:</strong></p>\n<p>Aprendizaje basado en el pensamiento Aprendizaje cooperativo </p>\n<p>Aprendizaje basado en problemas Explicación gran-grupo</p>\n<p>Aprendizaje basado en proyectos Técnicas y dinámicas de grupo</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775037144968-88grsrieh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Vinculación con proyectos del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775037144968-88grsrieh</odePageId>
+      <odeBlockId>block-1775037470932-uaatlpy56</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775037144968-88grsrieh</odePageId>
+          <odeBlockId>block-1775037470932-uaatlpy56</odeBlockId>
+          <odeIdeviceId>idevice-1775037470929-7nzbew2tw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>PLANES Y PROYECTOS:</strong></p>
+<p>Plan de digitalización, Plan de igualdad y equidad </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775037470929-7nzbew2tw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>PLANES Y PROYECTOS:</strong></p>\n<p>Plan de digitalización, Plan de igualdad y equidad </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775037149582-rnoa99drj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades complementarias</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775037149582-rnoa99drj</odePageId>
+      <odeBlockId>block-1775037518254-8jsblgtlu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775037149582-rnoa99drj</odePageId>
+          <odeBlockId>block-1775037518254-8jsblgtlu</odeBlockId>
+          <odeIdeviceId>idevice-1775037518252-g9gtl573z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se estudiaran distintas actividades complementarias, como la colaboración con otros departamentos como el de Economía para así poder dotar de un contexto lo más realista posible.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775037518252-g9gtl573z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se estudiaran distintas actividades complementarias, como la colaboración con otros departamentos como el de Economía para así poder dotar de un contexto lo más realista posible.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775037155326-j4badbqjm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Licencia y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencia y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775037155326-j4badbqjm</odePageId>
+      <odeBlockId>block-1775037567341-kglcl619w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775037155326-j4badbqjm</odePageId>
+          <odeBlockId>block-1775037567341-kglcl619w</odeBlockId>
+          <odeIdeviceId>idevice-1775037567339-05ep2z5r1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Licencia: Creative Commons BY-SA 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775037567339-05ep2z5r1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Licencia: Creative Commons BY-SA 4.0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
